@@ -243,13 +243,11 @@ project-all-files/
 
 ---
 
-## 11. License
 
-[Insert License Here]
 
 ---
 
-## 12. Acknowledgements
+## 11. Acknowledgements
 
 -   **Segment Anything Model 3 (SAM3)** by Meta AI
 -   **Ultralytics YOLOv8** for instance segmentation
